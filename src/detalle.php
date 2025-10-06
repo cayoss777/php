@@ -79,7 +79,7 @@ if (isset($_GET['det_id'])) {
         </li>
  
       </ul>
-      <a href="conexion_editar.php?edi_id=' . $rows['id'] . '" aria-describedby="tier-enterprise" class="mt-8 block rounded-md bg-indigo-500 px-3.5 py-2.5 text-center text-sm font-semibold text-white hover:bg-indigo-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 sm:mt-10">Editar</a>
+      <a href="editar.php?edi_id=' . $rows['id'] . '" aria-describedby="tier-enterprise" class="mt-8 block rounded-md bg-indigo-500 px-3.5 py-2.5 text-center text-sm font-semibold text-white hover:bg-indigo-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 sm:mt-10">Editar</a>
 
             
             
