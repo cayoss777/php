@@ -131,7 +131,7 @@
                       </svg>
                       Eliminar
                     </a>
-                    <a href="conexion_detalle.php?det_id=' . htmlspecialchars($rows['id']) . '" 
+                    <a href="detalle.php?det_id=' . htmlspecialchars($rows['id']) . '" 
                        class="inline-flex items-center px-3 py-1.5 bg-indigo-600 hover:bg-indigo-700 text-white text-xs rounded-md transition-colors duration-150">
                       <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
@@ -171,7 +171,7 @@
           Total de vendedores: <span class="font-medium"><?php echo $row_count; ?></span>
         </div>
         <div>
-          Última actualización: <?php echo date('d/m/Y H:i'); ?>
+          Última actualización: <?php echo date('d/m/Y'); ?>
         </div>
       </div>
     </div>

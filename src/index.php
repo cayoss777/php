@@ -6,6 +6,7 @@
 }
 
 echo "¡Conexión exitosa a MySQL desde PHP!";*/
-echo "Bienvenidos al servidor!";
-
+//echo "Bienvenidos al servidor!";
+header("Location:leer.php");
+exit();
 ?>
