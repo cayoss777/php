@@ -4,12 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-
-
-
-
   </head>
-  <body>
+  <body class="bg-gray-100 min-h-screen flex flex-col items-center justify-start p-6">
+  <header class="w-full bg-blue-600 text-white text-center py-4 rounded-lg shadow-md">
+    <h1 class="text-2xl font-bold">Gestión de Vendedores</h1>
+  </header>
+  <main class="mt-6 w-full max-w-3xl bg-white p-6 rounded-lg shadow-md">
 
 
 <div class="relative isolate bg-gray-900 px-1 py-1 sm:py-1 lg:px-8">
@@ -21,12 +21,19 @@
   <div class="mx-auto mt-16 grid max-w-lg grid-cols-1 items-center gap-y-6 sm:mt-20 sm:gap-y-0 lg:max-w-4xl lg:grid-cols-1">
   
 
-    <div class="rounded-3xl bg-gray-800 p-4 ring-1 ring-white/10 sm:p-10">
+    <div class="rounded-3xl bg-gray-800 p-4 ring-1 ring-white/10 sm:p-10 block rounded-md">
 
       
-      <div class="mx-auto max-w-4xl text-center">
+      <div class="mx-auto max-w-4xl text-center rounded-md">
+        <div class="bg-indigo-600 dark:bg-indigo-800 px-6 py-4 flex justify-between items-center">
+      <div class="flex items-center space-x-3">
+      
+        <h1 class="text-2xl font-bold text-white">Detalle de vendedor</h1>
+      </div>
+  
+      
+    </div>
     
-    <p class="mt-2 text-5xl font-semibold tracking-tight text-balance text-white sm:text-6xl">Detalle de vendedor</p>
   </div>
 
 
@@ -101,5 +108,7 @@ if (isset($_GET['det_id'])) {
 <!--der-->
  
     
- </body>
+   </main>
+</body>
+
 </html>

@@ -73,9 +73,11 @@
     }
   </script>
 </head>
-<body class="bg-gray-50 dark:bg-gray-900 min-h-screen p-4 md:p-6">
-
-
+<body class="bg-gray-100 min-h-screen flex flex-col items-center justify-start p-6">
+  <header class="w-full bg-blue-600 text-white text-center py-4 rounded-lg shadow-md">
+    <h1 class="text-2xl font-bold">Gestión de Vendedores</h1>
+  </header>
+  <main class="mt-6 w-full max-w-3xl bg-white p-6 rounded-lg shadow-md">
 
   <!-- Contenedor principal -->
   <div class="max-w-6xl mx-auto bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden">
@@ -186,6 +188,7 @@
 
 
 
-  
+  </main>
 </body>
+
 </html>
