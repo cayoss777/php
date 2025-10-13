@@ -20,10 +20,10 @@ services:
     container_name: mysql
     restart: always
     environment:
-      MYSQL_ROOT_PASSWORD: root
+      MYSQL_ROOT_PASSWORD: rootcayo
       MYSQL_DATABASE: tienda
-      MYSQL_USER: user
-      MYSQL_PASSWORD: pass
+      MYSQL_USER: cayo
+      MYSQL_PASSWORD: 1234
     ports:
       - "3306:3306"
     volumes:
