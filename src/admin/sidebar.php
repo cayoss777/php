@@ -6,7 +6,7 @@ $current_page = basename($_SERVER['PHP_SELF']);
 <aside class="main-sidebar sidebar-dark-primary elevation-4">
   <!-- Brand Logo -->
   <a href="index.php" class="brand-link text-center">
-    <img src="../assets/img/logo.png" alt="AdminLTE Logo" class="brand-image img-circle elevation-3" style="opacity: .8">
+    <img src="../../assets/img/logo.png" alt="AdminLTE Logo" class="brand-image img-circle elevation-3" style="opacity: .8">
     <span class="brand-text font-weight-light"><b>Admin</b>Panel</span>
   </a>
 
@@ -15,7 +15,8 @@ $current_page = basename($_SERVER['PHP_SELF']);
     <!-- Sidebar user panel -->
     <div class="user-panel mt-3 pb-3 mb-3 d-flex">
       <div class="image">
-        <img src="../assets/img/user-avatar.jpg" class="img-circle elevation-2" alt="User Image">
+        <img src="../../assets/img/user-avatar.jpg" class="img-circle elevation-2" alt="User Image">
+        
       </div>
       <div class="info">
         <a href="#" class="d-block"><?php echo $_SESSION['usuario_nombre'] ?? 'Administrador'; ?></a>
@@ -81,7 +82,34 @@ $current_page = basename($_SERVER['PHP_SELF']);
             </li>
           </ul>
         </li>
+<!--ddd-->
 
+<!-- Vendedores -->
+<li class="nav-item <?php echo strpos($_SERVER['REQUEST_URI'], 'vendedores') !== false ? 'menu-open' : ''; ?>">
+    <a href="#" class="nav-link <?php echo strpos($_SERVER['REQUEST_URI'], 'vendedores') !== false ? 'active' : ''; ?>">
+        <i class="nav-icon fas fa-users"></i>
+        <p>
+            Vendedores
+            <i class="right fas fa-angle-left"></i>
+        </p>
+    </a>
+    <ul class="nav nav-treeview">
+        <li class="nav-item">
+            <a href="../modules/vendedores/index.php" 
+               class="nav-link <?php echo basename($_SERVER['PHP_SELF']) == 'index.php' && strpos($_SERVER['REQUEST_URI'], 'vendedores') !== false ? 'active' : ''; ?>">
+                <i class="far fa-circle nav-icon"></i>
+                <p>Lista de Vendedores</p>
+            </a>
+        </li>
+        <li class="nav-item">
+            <a href="../modules/vendedores/crear.php" 
+               class="nav-link <?php echo basename($_SERVER['PHP_SELF']) == 'crear.php' ? 'active' : ''; ?>">
+                <i class="far fa-circle nav-icon"></i>
+                <p>Agregar Vendedor</p>
+            </a>
+        </li>
+    </ul>
+</li>
         <!-- Ventas -->
         <li class="nav-item">
           <a href="#" class="nav-link">
@@ -113,6 +141,9 @@ $current_page = basename($_SERVER['PHP_SELF']);
             </li>
           </ul>
         </li>
+
+
+
 
         <!-- Reportes -->
         <li class="nav-item">

@@ -1,45 +1,18 @@
 <?php
-// Incluye el archivo 'conectar.php', donde normalmente se crea la conexión a la base de datos mediante PDO.
-require 'includes/config.php';
-
-// Inicia la sesión o reanuda una ya existente.
-// Esto permite guardar y acceder a variables de sesión como $_SESSION["user_id"].
+// login.php
 session_start();
 
-// Verifica si el método de la solicitud HTTP es POST (es decir, si el formulario fue enviado).
-if ($_SERVER["REQUEST_METHOD"] == "POST") {
-
-    // Obtiene el nombre de usuario enviado desde el formulario.
-    $username = $_POST["username"];
-
-    // Obtiene la contraseña enviada desde el formulario.
-    $password = $_POST["password"];
-
-    // Prepara una consulta SQL para buscar al usuario por su nombre de usuario.
-    // Se usa un marcador (?) para evitar inyección SQL.
-    $stmt = $pdo->prepare("SELECT * FROM users WHERE username = ?");
-
-    // Ejecuta la consulta sustituyendo el marcador (?) con el valor de $username.
-    $stmt->execute([$username]);
-
-    // Obtiene el resultado como un arreglo asociativo (clave => valor) con los datos del usuario.
-    $user = $stmt->fetch(PDO::FETCH_ASSOC);
-
-    // Verifica si se encontró un usuario y si la contraseña ingresada coincide con la almacenada (hash).
-    if ($user && password_verify($password, $user["password"])) {
-
-        // Guarda el ID del usuario en la sesión para identificarlo en otras páginas.
-        $_SESSION["user_id"] = $user["id"];
-
-        // Guarda el nombre de usuario en la sesión para mostrarlo luego o identificarlo.
-        $_SESSION["username"] = $user["username"];
-
-        // Redirige al usuario al panel principal (dashboard.php) después de iniciar sesión correctamente.
-        //header("Location: dashboard.php");
-        //header("Location: dist/indexl.html");
-        //header("Location: dashboard.php");
-        //header('Location: dashboard/index.php');
-     header('Location: admin/index.php');
+if ($_SERVER['REQUEST_METHOD'] == 'POST') {
+    $username = $_POST['username'] ?? '';
+    $password = $_POST['password'] ?? '';
+    
+    // Validación simple (reemplaza con tu lógica real)
+    if ($username === 'admin' && $password === 'admin123') {
+        $_SESSION['usuario_id'] = 1;
+        $_SESSION['usuario_nombre'] = 'Administrador';
+        $_SESSION['usuario_rol'] = 'admin';
+        
+        header('Location: admin/index.php');
         exit();
     } else {
         $error = "Credenciales incorrectas";

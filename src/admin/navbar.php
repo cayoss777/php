@@ -1,6 +1,6 @@
 <?php
 // admin/navbar.php
-include '../includes/config.php';
+//include '../includes/config.php';
 //checkAuth();
 ?>
 <!-- Navbar -->
@@ -53,7 +53,7 @@ include '../includes/config.php';
       </a>
       <div class="dropdown-menu dropdown-menu-lg dropdown-menu-right">
         <span class="dropdown-item dropdown-header text-center">
-          <img src="../assets/img/user-avatar.jpg" class="img-circle elevation-2" alt="User Image" width="60">
+          <img src="../../assets/img/user-avatar.jpg" class="img-circle elevation-2" alt="User Image" width="60">
           <p class="mt-2">
             <?php echo $_SESSION['usuario_nombre'] ?? 'Administrador'; ?>
             <small>Miembro desde <?php echo date('M. Y'); ?></small>
@@ -67,7 +67,7 @@ include '../includes/config.php';
           <i class="fas fa-cog mr-2"></i> Configuración
         </a>
         <div class="dropdown-divider"></div>
-        <a href="../logout.php" class="dropdown-item text-danger">
+        <a href="../../logout.php" class="dropdown-item text-danger">
           <i class="fas fa-sign-out-alt mr-2"></i> Cerrar Sesión
         </a>
       </div>
