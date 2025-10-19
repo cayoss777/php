@@ -4,6 +4,8 @@ include '../../admin/header.php';
 include '../../admin/navbar.php';
 include '../../admin/sidebar.php';
 
+
+
 include '../../includes/config.php';
 include '../../includes/models/Vendedor.php';
 
@@ -60,6 +62,21 @@ $vendedor = new Vendedor($db);
                                     <i class="fas fa-plus"></i> Nuevo Vendedor
                                 </a>
                             </div>
+
+                              <div class="card-tools">
+                                <a href="acciones/pdf.php" class="btn btn-secondary btn-sm" target="_blank">
+                                    
+                                    <i class="fas fa-file-pdf me-3"></i>Generar PDF
+                                </a>
+                            </div>
+<!-- PDF
+<div class="card-tools">
+                                <a href="pdf.php" class="btn btn-success btn-sm">
+                                    <i class="fas fa-plus"></i> pdf
+                                </a>
+                            </div>
+                    -->
+                          
                         </div>
                         <!-- /.card-header -->
                         <div class="card-body">

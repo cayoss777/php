@@ -53,7 +53,7 @@
       </a>
       <div class="dropdown-menu dropdown-menu-lg dropdown-menu-right">
         <span class="dropdown-item dropdown-header text-center">
-          <img src="../assets/img/user-avatar.jpg" class="img-circle elevation-2" alt="User Image" width="60">
+          <img src="../../assets/img/user-avatar.jpg" class="img-circle elevation-2" alt="User Image" width="60">
           <p class="mt-2">
             <?php echo $_SESSION['usuario_nombre'] ?? 'Administrador'; ?>
             <small>Miembro desde <?php echo date('M. Y'); ?></small>
